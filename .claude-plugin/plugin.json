@@ -1,0 +1,16 @@
+{
+  "name": "flavonomics",
+  "displayName": "Flavonomics",
+  "version": "1.0.0",
+  "description": "Flavour data for ingredients, plus what top restaurants and bars pair on their menus.",
+  "author": {
+    "name": "Flavonomics",
+    "url": "https://flavonomics.com"
+  },
+  "homepage": "https://flavonomics.com",
+  "repository": "https://github.com/Flavonomics/flavonomics-plugin",
+  "documentationUrl": "https://flavonomics.com/developer",
+  "supportUrl": "https://flavonomics.com/contact",
+  "privacyPolicyUrl": "https://flavonomics.com/privacy-policy",
+  "keywords": ["flavour", "food", "drink", "pairing", "cocktails", "recipes", "menus"]
+}
