@@ -10,6 +10,7 @@
   "homepage": "https://flavonomics.com",
   "repository": "https://github.com/Flavonomics/flavonomics-plugin",
   "license": "MIT",
+  "icon": "./.claude-plugin/flavonomics_logo_1024.png",
   "documentationUrl": "https://flavonomics.com/developer",
   "supportUrl": "https://flavonomics.com/contact",
   "privacyPolicyUrl": "https://flavonomics.com/privacy-policy",
