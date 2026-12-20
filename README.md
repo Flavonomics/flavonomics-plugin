@@ -1,6 +1,6 @@
 # Flavonomics
 
-Flavour data for ingredients, plus what top restaurants and bars pair on their menus.
+Flavonomics reveals how the world’s best chefs and bartenders pair flavours.
 
 This plugin pairs the Flavonomics skill with the Flavonomics MCP connector. The connector gives Claude the tools. The skill tells Claude which tool fits each kind of question and how to report what comes back.
 
