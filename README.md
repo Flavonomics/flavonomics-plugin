@@ -23,10 +23,10 @@ Flavonomics keeps three sources apart, and Claude says which one a figure comes 
 
 ## What is in the plugin
 
-- `skills/flavonomics/SKILL.md`: instructions for Claude on using the Flavonomics tools
-- `.mcp.json`: a reference to the remote Flavonomics MCP server at `https://www.flavonomics.com/mcp`
+- The Flavonomics skill: instructions for Claude on using the Flavonomics tools
+- The Flavonomics connector: a link to the remote Flavonomics MCP server at `https://www.flavonomics.com/mcp`
 
-The plugin has no scripts, hooks or executables, and it runs nothing on your computer.
+The plugin is text only, apart from its icon, and it runs nothing on your computer.
 
 ## Sign-in and data
 
