@@ -1,8 +1,8 @@
 {
   "name": "flavonomics",
   "displayName": "Flavonomics",
-  "version": "1.0.1",
-  "description": "Flavour data for ingredients, plus what top restaurants and bars pair on their menus.",
+  "version": "1.0.2",
+  "description": "How the world’s best chefs and bartenders pair flavours.",
   "author": {
     "name": "Flavonomics",
     "url": "https://flavonomics.com"
